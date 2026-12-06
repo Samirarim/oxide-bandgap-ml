@@ -1,0 +1,17 @@
+# Tested with Python 3.14.6 on Windows 11.
+# Install into a local venv:  python -m venv .venv  &&  .venv/Scripts/python -m pip install -r requirements.txt
+
+# Core scientific stack
+numpy==2.5.5
+pandas==2.3.3
+matplotlib==3.11.2
+scikit-learn==1.9.1
+
+# Materials informatics
+pymatgen==2026.10.24   # Composition objects, oxidation-state guessing
+matminer==0.10.1       # matbench_expt_gap dataset + Magpie featurisers
+
+# Notebooks (executed headless with: jupyter nbconvert --to notebook --execute --inplace)
+jupyter==1.1.1
+nbconvert==7.17.2
+ipykernel==7.4.0
