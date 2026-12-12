@@ -1,0 +1,380 @@
+formula,type,template,pred_gap,uncertainty,P_nonmetal,margin,nearest_reference,distance_to_ref,flags
+In2SnO4,ternary,AB2O4,3.04,0.1,0.995,0.86,In2O3,0.846,
+Bi2WO4,ternary,AB2O4,2.952,0.114,0.924,0.838,WO3,6.259,uncommon oxidation state
+Sr(BiO2)2,ternary,AB2O4,2.905,0.068,0.943,0.837,WO3,10.756,
+Cu(SnO2)2,ternary,AB2O4,2.904,0.1,0.844,0.804,In2O3,7.131,
+TiInO3,ternary,ABO3,3.024,0.173,0.134,0.803,TiO2,6.289,classifier: metal; uncommon oxidation state
+Ba(SnO2)2,ternary,AB2O4,3.033,0.17,0.658,0.797,In2O3,9.495,
+GaO,binary,M2O2,2.999,0.203,0.983,0.796,In2O3,5.375,uncommon oxidation state
+Sn(BiO2)2,ternary,AB2O4,2.932,0.143,0.475,0.789,SnO2,7.61,classifier: metal
+Mg(BiO2)2,ternary,AB2O4,3.107,0.126,0.417,0.767,WO3,9.893,classifier: metal
+Zn(BiO2)2,ternary,AB2O4,2.848,0.082,0.572,0.766,In2O3,9.035,
+MgWO3,ternary,ABO3,3.058,0.181,0.002,0.761,WO3,4.83,classifier: metal
+La2BiO4,ternary,AB2O4,3.089,0.154,0.377,0.757,WO3,9.802,classifier: metal; uncommon oxidation state
+Ni(SnO2)2,ternary,AB2O4,3.105,0.142,0.547,0.753,In2O3,6.362,
+ZnO,binary,M2O2,2.894,0.153,0.961,0.741,ZnO,0.0,
+In2NiO4,ternary,AB2O4,2.85,0.115,0.288,0.734,In2O3,6.272,classifier: metal
+Ba(BiO2)2,ternary,AB2O4,2.79,0.056,0.927,0.734,WO3,11.326,
+InSnO3,ternary,ABO3,3.126,0.141,0.994,0.733,In2O3,1.038,uncommon oxidation state
+MgTi2O4,ternary,AB2O4,2.919,0.189,0.002,0.731,TiO2,2.416,classifier: metal; uncommon oxidation state
+SrVO3,ternary,ABO3,3.143,0.128,0.297,0.728,TiO2,5.977,classifier: metal; uncommon oxidation state
+GaBiO3,ternary,ABO3,2.927,0.202,0.994,0.725,In2O3,7.658,
+In2MoO4,ternary,AB2O4,2.803,0.081,0.846,0.722,CuO,8.458,uncommon oxidation state
+Bi2MoO4,ternary,AB2O4,2.811,0.096,0.957,0.716,WO3,7.516,uncommon oxidation state
+Ga2BiO4,ternary,AB2O4,3.165,0.12,0.995,0.715,In2O3,7.284,uncommon oxidation state
+BaV2O4,ternary,AB2O4,2.952,0.238,0.126,0.714,TiO2,7.532,classifier: metal; uncommon oxidation state
+TiIn2O4,ternary,AB2O4,2.823,0.111,0.31,0.712,TiO2,7.074,classifier: metal; uncommon oxidation state
+Ce2MgO4,ternary,AB2O4,3.037,0.253,0.086,0.71,TiO2,12.383,classifier: metal
+MgMoO3,ternary,ABO3,3.098,0.194,0.106,0.708,TiO2,6.787,classifier: metal
+BaCr2O4,ternary,AB2O4,2.932,0.229,0.019,0.703,TiO2,9.325,classifier: metal
+CoSnO3,ternary,ABO3,3.013,0.299,0.051,0.688,NiO,6.94,classifier: metal
+In(SnO2)2,ternary,AB2O4,3.178,0.141,0.993,0.681,In2O3,1.254,uncommon oxidation state
+Mg(MoO2)2,ternary,AB2O4,3.05,0.27,0.025,0.68,TiO2,7.2,classifier: metal; uncommon oxidation state
+La(SnO2)2,ternary,AB2O4,2.915,0.238,0.851,0.677,In2O3,8.961,uncommon oxidation state
+BaVO3,ternary,ABO3,2.89,0.216,0.417,0.674,TiO2,8.039,classifier: metal; uncommon oxidation state
+PbO2,binary,M2O4,2.857,0.199,0.927,0.658,SnO2,8.599,toxic (Cd/Pb)
+V(BiO2)2,ternary,AB2O4,2.709,0.061,0.986,0.648,WO3,7.009,uncommon oxidation state
+MnSnO3,ternary,ABO3,2.829,0.184,0.205,0.646,In2O3,6.747,classifier: metal
+In(BiO2)2,ternary,AB2O4,2.74,0.096,0.933,0.644,In2O3,7.839,uncommon oxidation state
+TiSnO3,ternary,ABO3,2.827,0.183,0.281,0.644,TiO2,6.206,classifier: metal
+Sn2O3,binary,M2O3,3.187,0.17,0.994,0.643,SnO2,0.824,
+SrCr2O4,ternary,AB2O4,3.162,0.197,0.015,0.641,TiO2,7.829,classifier: metal
+BaTi2O4,ternary,AB2O4,2.779,0.139,0.071,0.64,TiO2,7.49,classifier: metal; uncommon oxidation state
+LaIn2O4,ternary,AB2O4,2.979,0.34,0.698,0.639,In2O3,8.932,uncommon oxidation state
+Ga(BiO2)2,ternary,AB2O4,2.716,0.086,0.977,0.629,In2O3,8.366,uncommon oxidation state
+Bi2O3,binary,M2O3,2.817,0.191,0.96,0.627,SnO2,10.519,
+SrV2O4,ternary,AB2O4,3.067,0.306,0.022,0.626,TiO2,5.563,classifier: metal; uncommon oxidation state
+LaSnO3,ternary,ABO3,3.047,0.327,0.642,0.625,TiO2,8.623,uncommon oxidation state
+InCoO3,ternary,ABO3,2.893,0.276,0.068,0.617,NiO,7.037,classifier: metal
+BiWO3,ternary,ABO3,2.87,0.263,0.186,0.607,WO3,5.248,classifier: metal; uncommon oxidation state
+Ce2SnO4,ternary,AB2O4,2.999,0.393,0.087,0.606,TiO2,13.051,classifier: metal
+La(GaO2)2,ternary,AB2O4,3.154,0.245,0.675,0.601,TiO2,8.683,uncommon oxidation state
+La2VO4,ternary,AB2O4,2.814,0.22,0.384,0.595,TiO2,7.228,classifier: metal; uncommon oxidation state
+Ni2O,binary,M2O1,2.941,0.348,0.03,0.593,NiO,5.859,classifier: metal; uncommon oxidation state
+In2GaO4,ternary,AB2O4,3.175,0.234,0.993,0.591,In2O3,0.729,uncommon oxidation state
+In2WO4,ternary,AB2O4,2.748,0.166,0.1,0.581,WO3,5.501,classifier: metal; uncommon oxidation state
+InCuO3,ternary,ABO3,2.891,0.31,0.731,0.58,CuO,6.761,uncommon oxidation state
+Sb2O3,binary,M2O3,3.118,0.303,0.846,0.579,SnO2,3.01,
+InO,binary,M2O2,2.868,0.29,0.996,0.579,In2O3,2.917,uncommon oxidation state
+Ni2SnO4,ternary,AB2O4,2.828,0.253,0.02,0.575,NiO,5.73,classifier: metal
+Mn(SnO2)2,ternary,AB2O4,2.67,0.103,0.637,0.567,In2O3,6.388,
+Mg2CoO4,ternary,AB2O4,2.807,0.247,0.0,0.56,NiO,7.025,classifier: metal; uncommon oxidation state
+Zn(SnO2)2,ternary,AB2O4,3.343,0.097,0.956,0.56,In2O3,4.83,
+NiSnO3,ternary,ABO3,3.171,0.273,0.055,0.556,NiO,6.23,classifier: metal
+MnInO3,ternary,ABO3,2.74,0.186,0.153,0.555,In2O3,6.738,classifier: metal; uncommon oxidation state
+CoNiO3,ternary,ABO3,2.92,0.366,0.008,0.554,NiO,4.893,classifier: metal; uncommon oxidation state
+VIn2O4,ternary,AB2O4,2.64,0.089,0.852,0.552,TiO2,7.29,uncommon oxidation state
+Ni(BiO2)2,ternary,AB2O4,2.762,0.215,0.029,0.547,WO3,8.199,classifier: metal
+SrNiO3,ternary,ABO3,2.995,0.453,0.006,0.542,TiO2,7.945,classifier: metal; uncommon oxidation state
+CrIn2O4,ternary,AB2O4,2.641,0.102,0.504,0.539,CuO,8.015,uncommon oxidation state
+CeZn2O4,ternary,AB2O4,2.855,0.327,0.087,0.528,TiO2,11.323,classifier: metal
+SrMn2O4,ternary,AB2O4,2.835,0.312,0.002,0.523,TiO2,6.059,classifier: metal
+SrCoO3,ternary,ABO3,2.864,0.342,0.004,0.522,TiO2,9.031,classifier: metal; uncommon oxidation state
+BaIn2O4,ternary,AB2O4,3.268,0.213,0.761,0.518,In2O3,9.399,
+Mg2CrO4,ternary,AB2O4,2.932,0.415,0.003,0.517,TiO2,6.221,classifier: metal; uncommon oxidation state
+Mg2VO4,ternary,AB2O4,2.967,0.451,0.037,0.516,TiO2,3.885,classifier: metal; uncommon oxidation state
+SrMoO3,ternary,ABO3,2.772,0.259,0.033,0.513,TiO2,8.271,classifier: metal
+SrCrO3,ternary,ABO3,2.819,0.307,0.203,0.513,TiO2,7.827,classifier: metal; uncommon oxidation state
+BaTiO3,ternary,ABO3,3.206,0.284,0.95,0.51,TiO2,7.986,
+SrWO3,ternary,ABO3,2.726,0.217,0.001,0.509,WO3,7.265,classifier: metal
+SnBiO3,ternary,ABO3,2.663,0.155,0.895,0.508,SnO2,6.863,uncommon oxidation state
+Cr(SnO2)2,ternary,AB2O4,2.563,0.056,0.937,0.507,CuO,7.948,uncommon oxidation state
+In2BiO4,ternary,AB2O4,2.596,0.089,0.976,0.507,In2O3,6.587,uncommon oxidation state
+Co2CuO4,ternary,AB2O4,2.853,0.348,0.005,0.505,NiO,6.75,classifier: metal
+Ga(SnO2)2,ternary,AB2O4,3.373,0.124,0.991,0.502,In2O3,1.323,uncommon oxidation state
+Sr(CuO2)2,ternary,AB2O4,2.803,0.306,0.007,0.497,CuO,8.362,classifier: metal; uncommon oxidation state
+Zn(GaO2)2,ternary,AB2O4,3.325,0.178,0.992,0.497,ZnO,5.499,
+InBiO3,ternary,ABO3,2.629,0.132,0.983,0.496,In2O3,7.052,
+MnCoO3,ternary,ABO3,2.905,0.409,0.074,0.495,NiO,5.524,classifier: metal
+LaTiO3,ternary,ABO3,3.145,0.367,0.303,0.488,TiO2,6.407,classifier: metal; uncommon oxidation state
+Mn2O7,binary,M2O7,2.843,0.36,0.117,0.482,TiO2,4.592,classifier: metal
+Sn2MoO4,ternary,AB2O4,2.645,0.166,0.98,0.479,CuO,8.402,
+LaCe2O4,ternary,AB2O4,2.605,0.127,0.688,0.479,TiO2,12.838,uncommon oxidation state
+Ce(GaO2)2,ternary,AB2O4,2.752,0.276,0.145,0.476,TiO2,11.683,classifier: metal; uncommon oxidation state
+MgV2O4,ternary,AB2O4,2.842,0.367,0.004,0.476,TiO2,2.993,classifier: metal; uncommon oxidation state
+Zn2SnO4,ternary,AB2O4,3.469,0.057,0.915,0.474,In2O3,5.211,
+Sr2MnO4,ternary,AB2O4,2.991,0.518,0.011,0.474,TiO2,7.204,classifier: metal; high uncertainty
+Ga2MoO4,ternary,AB2O4,2.642,0.168,0.86,0.473,CuO,8.187,uncommon oxidation state
+Mn2O3,binary,M2O3,2.851,0.379,0.111,0.472,TiO2,3.564,classifier: metal
+Ba2TiO4,ternary,AB2O4,2.744,0.275,0.476,0.468,TiO2,8.985,classifier: metal
+Mn2CoO4,ternary,AB2O4,3.004,0.528,0.035,0.467,NiO,5.522,classifier: metal; high uncertainty
+BaCrO3,ternary,ABO3,2.583,0.118,0.193,0.465,TiO2,9.49,classifier: metal; uncommon oxidation state
+CeInO3,ternary,ABO3,2.911,0.447,0.033,0.463,TiO2,12.215,classifier: metal
+CuSnO3,ternary,ABO3,2.663,0.2,0.17,0.463,CuO,6.648,classifier: metal
+InNiO3,ternary,ABO3,3.162,0.377,0.078,0.461,NiO,6.332,classifier: metal; uncommon oxidation state
+Ba2VO4,ternary,AB2O4,2.829,0.368,0.775,0.46,TiO2,9.026,uncommon oxidation state
+Mn(CoO2)2,ternary,AB2O4,2.927,0.468,0.056,0.459,NiO,5.686,classifier: metal
+Sr2VO4,ternary,AB2O4,3.185,0.358,0.931,0.457,TiO2,6.823,uncommon oxidation state
+In(NiO2)2,ternary,AB2O4,2.731,0.274,0.109,0.456,NiO,5.911,classifier: metal; uncommon oxidation state
+Mg(CuO2)2,ternary,AB2O4,2.753,0.297,0.002,0.455,CuO,6.097,classifier: metal; uncommon oxidation state
+GaWO3,ternary,ABO3,2.764,0.312,0.021,0.452,WO3,4.658,classifier: metal; uncommon oxidation state
+Cu(NiO2)2,ternary,AB2O4,2.941,0.489,0.012,0.452,NiO,5.811,classifier: metal; uncommon oxidation state
+CeZnO3,ternary,ABO3,2.923,0.473,0.016,0.45,TiO2,11.741,classifier: metal
+SrTi2O4,ternary,AB2O4,3.105,0.449,0.021,0.446,TiO2,5.463,classifier: metal; uncommon oxidation state
+La2CeO4,ternary,AB2O4,2.665,0.222,0.47,0.442,TiO2,11.627,classifier: metal; uncommon oxidation state
+Cr(BiO2)2,ternary,AB2O4,2.564,0.122,0.964,0.442,WO3,8.228,uncommon oxidation state
+In2CuO4,ternary,AB2O4,2.626,0.184,0.966,0.441,In2O3,7.06,
+Co(SnO2)2,ternary,AB2O4,2.707,0.267,0.587,0.441,NiO,7.274,
+MnIn2O4,ternary,AB2O4,2.617,0.177,0.258,0.44,In2O3,6.366,classifier: metal
+BiMoO3,ternary,ABO3,2.647,0.209,0.561,0.438,WO3,6.829,uncommon oxidation state
+Sr2CrO4,ternary,AB2O4,3.042,0.521,0.433,0.437,TiO2,8.303,classifier: metal; high uncertainty; uncommon oxidation state
+Ga2SnO4,ternary,AB2O4,3.478,0.086,0.994,0.436,In2O3,1.674,
+Ti(SnO2)2,ternary,AB2O4,2.651,0.221,0.651,0.429,TiO2,7.046,
+BaMn2O4,ternary,AB2O4,2.706,0.282,0.003,0.424,TiO2,7.937,classifier: metal
+In(GaO2)2,ternary,AB2O4,3.379,0.203,0.992,0.418,In2O3,1.562,uncommon oxidation state
+Sn2BiO4,ternary,AB2O4,2.539,0.125,0.951,0.414,SnO2,6.49,uncommon oxidation state
+MnNiO3,ternary,ABO3,3.101,0.486,0.024,0.413,NiO,4.65,classifier: metal
+LaTi2O4,ternary,AB2O4,3.25,0.345,0.021,0.405,TiO2,6.176,classifier: metal; uncommon oxidation state
+Cu(BiO2)2,ternary,AB2O4,2.521,0.118,0.21,0.403,WO3,9.779,classifier: metal
+Mg2NiO4,ternary,AB2O4,3.235,0.364,0.0,0.402,NiO,6.354,classifier: metal; uncommon oxidation state
+CoBiO3,ternary,ABO3,2.531,0.132,0.113,0.399,WO3,9.049,classifier: metal
+Sr2CeO4,ternary,AB2O4,3.497,0.112,0.222,0.391,TiO2,11.957,classifier: metal
+ZnIn2O4,ternary,AB2O4,3.4,0.209,0.991,0.391,In2O3,4.756,
+Ti(GaO2)2,ternary,AB2O4,2.557,0.167,0.281,0.39,TiO2,6.182,classifier: metal; uncommon oxidation state
+Ce2TiO4,ternary,AB2O4,2.868,0.48,0.744,0.388,TiO2,11.994,uncommon oxidation state
+MgIn2O4,ternary,AB2O4,3.495,0.118,0.314,0.387,In2O3,6.418,classifier: metal
+Ba2WO4,ternary,AB2O4,3.34,0.281,0.014,0.379,WO3,9.097,classifier: metal
+MnBiO3,ternary,ABO3,2.496,0.121,0.722,0.375,WO3,7.208,uncommon oxidation state
+Sn2WO4,ternary,AB2O4,2.566,0.195,0.745,0.372,WO3,4.982,
+In2CoO4,ternary,AB2O4,2.605,0.238,0.274,0.368,NiO,7.354,classifier: metal
+CoO2,binary,M2O4,3.117,0.516,0.07,0.366,NiO,5.729,classifier: metal; high uncertainty; uncommon oxidation state
+Sr2NiO4,ternary,AB2O4,3.212,0.424,0.006,0.364,TiO2,8.391,classifier: metal; uncommon oxidation state
+Ga2O3,binary,M2O3,3.513,0.124,0.992,0.364,In2O3,4.713,
+InMoO3,ternary,ABO3,2.451,0.089,0.533,0.361,CuO,8.227,uncommon oxidation state
+Ni2BiO4,ternary,AB2O4,2.463,0.102,0.076,0.361,WO3,7.477,classifier: metal; uncommon oxidation state
+Fe(SnO2)2,ternary,AB2O4,2.516,0.159,0.183,0.357,NiO,8.004,classifier: metal
+InWO3,ternary,ABO3,2.62,0.264,0.008,0.355,WO3,4.757,classifier: metal; uncommon oxidation state
+Ti2O3,binary,M2O3,3.111,0.535,0.006,0.354,TiO2,1.052,classifier: metal; high uncertainty; uncommon oxidation state
+InGaO3,ternary,ABO3,3.501,0.156,0.994,0.343,In2O3,1.254,
+Mg(WO2)2,ternary,AB2O4,2.433,0.092,0.005,0.341,WO3,4.665,classifier: metal; uncommon oxidation state
+LaBiO3,ternary,ABO3,2.579,0.24,0.563,0.339,WO3,9.478,
+Mg(NiO2)2,ternary,AB2O4,2.685,0.347,0.0,0.338,NiO,5.561,classifier: metal; uncommon oxidation state
+Ni2O3,binary,M2O3,3.159,0.509,0.08,0.331,NiO,3.713,classifier: metal; high uncertainty; uncommon oxidation state
+La(BiO2)2,ternary,AB2O4,2.494,0.166,0.962,0.328,WO3,9.808,uncommon oxidation state
+Mn2NiO4,ternary,AB2O4,3.203,0.469,0.047,0.328,NiO,4.844,classifier: metal
+CrInO3,ternary,ABO3,2.434,0.105,0.375,0.328,CuO,7.675,classifier: metal
+CeIn2O4,ternary,AB2O4,2.724,0.399,0.106,0.325,TiO2,11.983,classifier: metal; uncommon oxidation state
+GaMoO3,ternary,ABO3,2.545,0.222,0.225,0.322,CuO,7.962,classifier: metal; uncommon oxidation state
+Fe2NiO4,ternary,AB2O4,2.663,0.344,0.159,0.32,NiO,6.939,classifier: metal
+InFeO3,ternary,ABO3,2.577,0.258,0.105,0.319,NiO,7.962,classifier: metal
+Ba2CeO4,ternary,AB2O4,3.374,0.312,0.121,0.314,TiO2,12.856,classifier: metal
+Mn(GaO2)2,ternary,AB2O4,2.698,0.393,0.146,0.306,ZnO,6.673,classifier: metal
+TiGaO3,ternary,ABO3,2.575,0.27,0.186,0.305,TiO2,5.398,classifier: metal; uncommon oxidation state
+Co(BiO2)2,ternary,AB2O4,2.489,0.185,0.155,0.304,WO3,9.38,classifier: metal
+MgMn2O4,ternary,AB2O4,2.59,0.287,0.0,0.303,TiO2,3.961,classifier: metal
+Sr2WO4,ternary,AB2O4,3.495,0.208,0.007,0.297,WO3,8.239,classifier: metal
+Mg2MnO4,ternary,AB2O4,3.236,0.47,0.0,0.294,TiO2,4.619,classifier: metal
+Mn(BiO2)2,ternary,AB2O4,2.429,0.135,0.828,0.294,WO3,7.89,
+VInO3,ternary,ABO3,2.416,0.137,0.774,0.279,TiO2,6.57,uncommon oxidation state
+Zn2MoO4,ternary,AB2O4,2.509,0.232,0.341,0.277,CuO,7.208,classifier: metal
+Ti(BiO2)2,ternary,AB2O4,2.422,0.146,0.836,0.276,WO3,7.623,uncommon oxidation state
+In(CuO2)2,ternary,AB2O4,2.451,0.181,0.483,0.27,CuO,6.261,classifier: metal; uncommon oxidation state
+BaLa2O4,ternary,AB2O4,3.155,0.577,0.467,0.268,TiO2,9.538,classifier: metal; high uncertainty
+Ga2WO4,ternary,AB2O4,2.506,0.239,0.154,0.268,WO3,5.555,classifier: metal; uncommon oxidation state
+Co2SnO4,ternary,AB2O4,2.517,0.251,0.034,0.266,NiO,6.786,classifier: metal
+Cu2SnO4,ternary,AB2O4,2.382,0.117,0.044,0.265,CuO,6.081,classifier: metal
+Ce2CuO4,ternary,AB2O4,2.467,0.206,0.001,0.261,TiO2,13.341,classifier: metal
+SrMnO3,ternary,ABO3,3.523,0.217,0.012,0.26,TiO2,6.465,classifier: metal
+SnWO3,ternary,ABO3,2.567,0.309,0.074,0.259,WO3,4.174,classifier: metal
+CeSnO3,ternary,ABO3,2.61,0.353,0.075,0.257,TiO2,12.118,classifier: metal
+La2MnO4,ternary,AB2O4,2.74,0.484,0.177,0.256,TiO2,7.202,classifier: metal
+MgNiO3,ternary,ABO3,2.664,0.411,0.0,0.253,NiO,5.942,classifier: metal; uncommon oxidation state
+GaSnO3,ternary,ABO3,3.684,0.068,0.993,0.248,In2O3,1.544,uncommon oxidation state
+Fe(CoO2)2,ternary,AB2O4,2.581,0.335,0.071,0.246,NiO,7.15,classifier: metal
+Ce2BiO4,ternary,AB2O4,2.49,0.246,0.05,0.244,WO3,14.301,classifier: metal; uncommon oxidation state
+MgCr2O4,ternary,AB2O4,2.532,0.292,0.001,0.24,TiO2,6.37,classifier: metal
+Ce(SnO2)2,ternary,AB2O4,2.536,0.296,0.382,0.239,TiO2,11.888,classifier: metal
+SrCe2O4,ternary,AB2O4,2.41,0.172,0.056,0.238,TiO2,13.245,classifier: metal
+CoO,binary,M2O2,3.222,0.541,0.256,0.237,NiO,4.988,classifier: metal; high uncertainty
+Ce2ZnO4,ternary,AB2O4,3.356,0.408,0.023,0.236,TiO2,12.835,classifier: metal
+FeBiO3,ternary,ABO3,2.316,0.083,0.508,0.233,WO3,10.08,
+V(SnO2)2,ternary,AB2O4,2.389,0.16,0.983,0.229,TiO2,7.302,uncommon oxidation state
+Ce2GaO4,ternary,AB2O4,3.252,0.528,0.154,0.22,TiO2,12.919,classifier: metal; high uncertainty; uncommon oxidation state
+SrLa2O4,ternary,AB2O4,3.385,0.397,0.609,0.218,TiO2,8.793,
+CeTiO3,ternary,ABO3,2.496,0.279,0.149,0.217,TiO2,10.68,classifier: metal; uncommon oxidation state
+MgTiO3,ternary,ABO3,3.392,0.394,0.214,0.215,TiO2,2.775,classifier: metal
+Ga2CoO4,ternary,AB2O4,2.43,0.215,0.158,0.214,NiO,6.812,classifier: metal
+Ba2CrO4,ternary,AB2O4,2.588,0.373,0.173,0.214,TiO2,10.178,classifier: metal; uncommon oxidation state
+Sr(SnO2)2,ternary,AB2O4,3.548,0.238,0.895,0.214,In2O3,8.818,
+MgCrO3,ternary,ABO3,2.698,0.484,0.01,0.213,TiO2,6.147,classifier: metal; uncommon oxidation state
+Zn2WO4,ternary,AB2O4,2.557,0.345,0.01,0.212,WO3,5.19,classifier: metal
+Sr2CoO4,ternary,AB2O4,2.818,0.611,0.014,0.207,TiO2,9.258,classifier: metal; high uncertainty; uncommon oxidation state
+Co2NiO4,ternary,AB2O4,3.304,0.491,0.015,0.205,NiO,5.115,classifier: metal
+CrSnO3,ternary,ABO3,2.343,0.139,0.853,0.204,CuO,7.583,uncommon oxidation state
+Sr(MoO2)2,ternary,AB2O4,2.438,0.235,0.004,0.203,TiO2,8.414,classifier: metal; uncommon oxidation state
+Fe(BiO2)2,ternary,AB2O4,2.379,0.178,0.511,0.2,WO3,10.193,
+TiBiO3,ternary,ABO3,2.349,0.15,0.58,0.198,WO3,6.922,uncommon oxidation state
+Mg(CoO2)2,ternary,AB2O4,2.511,0.314,0.0,0.197,NiO,6.734,classifier: metal
+Cr(GaO2)2,ternary,AB2O4,2.541,0.345,0.477,0.196,CuO,7.611,classifier: metal; uncommon oxidation state
+Ba2NiO4,ternary,AB2O4,2.504,0.311,0.002,0.194,TiO2,10.268,classifier: metal; uncommon oxidation state
+Fe(NiO2)2,ternary,AB2O4,2.559,0.367,0.059,0.192,NiO,6.094,classifier: metal; uncommon oxidation state
+Ga2NiO4,ternary,AB2O4,2.556,0.367,0.137,0.189,NiO,6.208,classifier: metal
+SrCeO3,ternary,ABO3,2.508,0.32,0.331,0.188,TiO2,12.24,classifier: metal
+Cr(CuO2)2,ternary,AB2O4,2.451,0.265,0.294,0.185,CuO,5.708,classifier: metal; uncommon oxidation state
+In2FeO4,ternary,AB2O4,2.436,0.253,0.146,0.183,NiO,8.083,classifier: metal
+MnFeO3,ternary,ABO3,2.366,0.183,0.069,0.182,NiO,6.892,classifier: metal
+NiBiO3,ternary,ABO3,2.386,0.204,0.058,0.182,WO3,7.602,classifier: metal; uncommon oxidation state
+MnCuO3,ternary,ABO3,2.515,0.333,0.009,0.182,CuO,6.017,classifier: metal
+LaV2O4,ternary,AB2O4,2.438,0.268,0.055,0.17,TiO2,6.302,classifier: metal; uncommon oxidation state
+Co2BiO4,ternary,AB2O4,2.246,0.08,0.042,0.167,WO3,9.271,classifier: metal
+Ba(CuO2)2,ternary,AB2O4,2.424,0.26,0.016,0.164,CuO,9.746,classifier: metal; uncommon oxidation state
+NiO2,binary,M2O4,3.372,0.464,0.138,0.164,NiO,4.017,classifier: metal; uncommon oxidation state
+Ti2WO4,ternary,AB2O4,2.349,0.187,0.011,0.162,WO3,4.903,classifier: metal; uncommon oxidation state
+Fe2CoO4,ternary,AB2O4,2.44,0.278,0.596,0.162,NiO,7.576,
+MgCoO3,ternary,ABO3,2.506,0.349,0.0,0.157,NiO,6.784,classifier: metal; uncommon oxidation state
+MnZnO3,ternary,ABO3,2.46,0.305,0.004,0.155,ZnO,5.588,classifier: metal
+MgSnO3,ternary,ABO3,3.711,0.138,0.469,0.152,In2O3,6.969,classifier: metal
+SnMoO3,ternary,ABO3,2.399,0.248,0.792,0.151,CuO,8.145,
+V2BiO4,ternary,AB2O4,2.41,0.261,0.138,0.149,WO3,6.088,classifier: metal; uncommon oxidation state
+La2TiO4,ternary,AB2O4,3.36,0.493,0.75,0.146,TiO2,7.132,uncommon oxidation state
+CeTi2O4,ternary,AB2O4,2.586,0.44,0.012,0.146,TiO2,10.034,classifier: metal; uncommon oxidation state
+Ba(CoO2)2,ternary,AB2O4,2.372,0.228,0.003,0.144,NiO,10.205,classifier: metal
+CoCuO3,ternary,ABO3,2.476,0.338,0.003,0.138,NiO,6.785,classifier: metal; uncommon oxidation state
+Ba2SnO4,ternary,AB2O4,3.598,0.271,0.342,0.131,In2O3,10.79,classifier: metal
+La(CuO2)2,ternary,AB2O4,2.317,0.187,0.389,0.13,TiO2,9.287,classifier: metal; uncommon oxidation state
+VSnO3,ternary,ABO3,2.286,0.156,0.803,0.13,TiO2,6.507,uncommon oxidation state
+Sr(CoO2)2,ternary,AB2O4,2.465,0.34,0.001,0.125,NiO,8.819,classifier: metal
+In(CoO2)2,ternary,AB2O4,2.34,0.223,0.084,0.117,NiO,6.949,classifier: metal
+Co(NiO2)2,ternary,AB2O4,3.337,0.55,0.046,0.114,NiO,4.721,classifier: metal; high uncertainty; uncommon oxidation state
+Mn(CuO2)2,ternary,AB2O4,2.513,0.405,0.027,0.109,CuO,5.554,classifier: metal
+MnZn2O4,ternary,AB2O4,2.467,0.36,0.008,0.107,ZnO,5.337,classifier: metal
+La2WO4,ternary,AB2O4,2.288,0.182,0.013,0.106,WO3,7.544,classifier: metal; uncommon oxidation state
+MnGaO3,ternary,ABO3,2.426,0.32,0.043,0.106,TiO2,6.478,classifier: metal; uncommon oxidation state
+V2SnO4,ternary,AB2O4,2.418,0.315,0.321,0.103,TiO2,5.976,classifier: metal; uncommon oxidation state
+ZrO,binary,M2O2,2.546,0.445,0.818,0.101,TiO2,6.551,uncommon oxidation state
+Co2O,binary,M2O1,2.408,0.31,0.013,0.098,NiO,10.501,classifier: metal; uncommon oxidation state
+MgVO3,ternary,ABO3,2.653,0.555,0.008,0.097,TiO2,3.312,classifier: metal; high uncertainty; uncommon oxidation state
+Ce2InO4,ternary,AB2O4,3.391,0.512,0.115,0.097,TiO2,13.152,classifier: metal; high uncertainty; uncommon oxidation state
+Ce(BiO2)2,ternary,AB2O4,2.311,0.216,0.568,0.095,WO3,12.942,uncommon oxidation state
+TiZn2O4,ternary,AB2O4,2.314,0.221,0.02,0.092,TiO2,5.342,classifier: metal
+CrBiO3,ternary,ABO3,2.234,0.141,0.944,0.092,WO3,7.696,
+Ce2VO4,ternary,AB2O4,2.27,0.184,0.342,0.085,TiO2,12.057,classifier: metal; uncommon oxidation state
+Sb2O5,binary,M2O5,3.735,0.181,0.157,0.084,SnO2,2.97,classifier: metal
+Mn(NiO2)2,ternary,AB2O4,3.322,0.602,0.038,0.076,NiO,4.43,classifier: metal; high uncertainty
+FeSnO3,ternary,ABO3,2.342,0.272,0.083,0.07,NiO,7.868,classifier: metal
+W2O5,binary,M2O5,2.422,0.354,0.061,0.068,WO3,1.011,classifier: metal
+La2CrO4,ternary,AB2O4,2.337,0.272,0.35,0.065,TiO2,8.401,classifier: metal; uncommon oxidation state
+Ba(FeO2)2,ternary,AB2O4,2.502,0.439,0.002,0.064,NiO,11.3,classifier: metal
+Mn2SnO4,ternary,AB2O4,2.244,0.181,0.034,0.063,TiO2,6.673,classifier: metal
+Ti2InO4,ternary,AB2O4,2.361,0.3,0.331,0.06,TiO2,5.791,classifier: metal; uncommon oxidation state
+FeNiO3,ternary,ABO3,2.399,0.342,0.035,0.057,NiO,6.386,classifier: metal; uncommon oxidation state
+Mg2MoO4,ternary,AB2O4,3.665,0.28,0.025,0.055,TiO2,6.763,classifier: metal
+Ce2O3,binary,M2O3,3.461,0.486,0.979,0.053,TiO2,13.817,
+V2InO4,ternary,AB2O4,2.355,0.305,0.444,0.05,TiO2,6.119,classifier: metal; uncommon oxidation state
+Ba(GaO2)2,ternary,AB2O4,3.737,0.216,0.854,0.047,In2O3,9.326,
+Sr(FeO2)2,ternary,AB2O4,2.498,0.451,0.001,0.047,NiO,10.068,classifier: metal
+Sr2MoO4,ternary,AB2O4,3.541,0.417,0.217,0.042,TiO2,8.651,classifier: metal
+La2MoO4,ternary,AB2O4,2.174,0.132,0.045,0.042,TiO2,8.799,classifier: metal; uncommon oxidation state
+Ga2CuO4,ternary,AB2O4,2.52,0.483,0.943,0.037,CuO,6.842,
+V(GaO2)2,ternary,AB2O4,2.327,0.291,0.706,0.036,TiO2,6.411,uncommon oxidation state
+LaInO3,ternary,ABO3,3.498,0.467,0.834,0.035,TiO2,8.748,
+Mn(FeO2)2,ternary,AB2O4,2.232,0.201,0.163,0.031,NiO,7.39,classifier: metal
+GaNiO3,ternary,ABO3,2.566,0.537,0.088,0.029,NiO,5.707,classifier: metal; high uncertainty; uncommon oxidation state
+FeCuO3,ternary,ABO3,2.284,0.257,0.028,0.027,NiO,7.915,classifier: metal; uncommon oxidation state
+CeBiO3,ternary,ABO3,2.303,0.277,0.076,0.026,WO3,13.217,classifier: metal
+Zn2CrO4,ternary,AB2O4,2.289,0.266,0.106,0.023,CuO,6.512,classifier: metal; uncommon oxidation state
+CeMgO3,ternary,ABO3,3.596,0.382,0.494,0.022,TiO2,11.089,classifier: metal
+Sn(MoO2)2,ternary,AB2O4,2.327,0.305,0.177,0.022,CuO,8.145,classifier: metal; uncommon oxidation state
+LaCuO3,ternary,ABO3,2.455,0.434,0.022,0.021,TiO2,8.935,classifier: metal; uncommon oxidation state
+TiZnO3,ternary,ABO3,2.22,0.199,0.04,0.021,TiO2,4.665,classifier: metal
+Cr(MoO2)2,ternary,AB2O4,2.301,0.281,0.116,0.019,TiO2,7.699,classifier: metal; uncommon oxidation state
+Sr(NiO2)2,ternary,AB2O4,2.386,0.369,0.0,0.017,TiO2,7.886,classifier: metal; uncommon oxidation state
+Fe2CuO4,ternary,AB2O4,2.335,0.319,0.012,0.016,NiO,8.222,classifier: metal
+Zn2NiO4,ternary,AB2O4,2.413,0.399,0.005,0.014,NiO,4.798,classifier: metal; uncommon oxidation state
+Cr2MoO4,ternary,AB2O4,2.379,0.369,0.029,0.01,TiO2,7.474,classifier: metal; uncommon oxidation state
+Cr(NiO2)2,ternary,AB2O4,2.347,0.338,0.127,0.009,NiO,6.322,classifier: metal; uncommon oxidation state
+CuBiO3,ternary,ABO3,2.178,0.17,0.027,0.008,WO3,9.476,classifier: metal; uncommon oxidation state
+Mn2InO4,ternary,AB2O4,2.135,0.128,0.068,0.006,TiO2,6.779,classifier: metal; uncommon oxidation state
+Ga2FeO4,ternary,AB2O4,2.338,0.332,0.08,0.006,NiO,7.577,classifier: metal
+Cr(CoO2)2,ternary,AB2O4,2.096,0.094,0.024,0.002,NiO,7.25,classifier: metal
+SrIn2O4,ternary,AB2O4,3.911,0.09,0.826,-0.001,In2O3,8.735,
+La2NiO4,ternary,AB2O4,2.152,0.155,0.02,-0.003,TiO2,7.76,classifier: metal
+Ba2MnO4,ternary,AB2O4,2.292,0.297,0.003,-0.006,TiO2,9.33,classifier: metal
+Cr2NiO4,ternary,AB2O4,2.147,0.158,0.08,-0.011,CuO,6.897,classifier: metal
+LaCeO3,ternary,ABO3,3.551,0.471,0.973,-0.022,TiO2,11.888,
+SrTiO3,ternary,ABO3,3.767,0.255,0.863,-0.022,TiO2,5.866,
+VBiO3,ternary,ABO3,2.142,0.165,0.973,-0.023,WO3,6.167,uncommon oxidation state
+Mg(SnO2)2,ternary,AB2O4,3.95,0.083,0.278,-0.033,In2O3,6.481,classifier: metal
+La2SnO4,ternary,AB2O4,3.718,0.317,0.619,-0.035,TiO2,8.731,
+NbO2,binary,M2O4,2.085,0.122,0.377,-0.038,TiO2,6.853,classifier: metal; uncommon oxidation state
+Mg(FeO2)2,ternary,AB2O4,2.232,0.272,0.0,-0.04,NiO,8.175,classifier: metal
+Ti2SnO4,ternary,AB2O4,2.265,0.31,0.191,-0.045,TiO2,5.643,classifier: metal; uncommon oxidation state
+Ba2MoO4,ternary,AB2O4,3.622,0.423,0.189,-0.046,TiO2,10.49,classifier: metal
+CrO,binary,M2O2,2.189,0.236,0.966,-0.047,CuO,6.266,uncommon oxidation state
+CuO,binary,M2O2,2.262,0.31,0.279,-0.048,CuO,0.0,classifier: metal
+ZnNiO3,ternary,ABO3,2.418,0.466,0.005,-0.048,NiO,4.614,classifier: metal; uncommon oxidation state
+CrMoO3,ternary,ABO3,2.239,0.293,0.135,-0.054,TiO2,7.419,classifier: metal; uncommon oxidation state
+V(CuO2)2,ternary,AB2O4,2.027,0.084,0.084,-0.057,CuO,6.598,classifier: metal; uncommon oxidation state
+BaCeO3,ternary,ABO3,2.334,0.403,0.207,-0.069,TiO2,12.928,classifier: metal
+In(WO2)2,ternary,AB2O4,2.301,0.386,0.047,-0.086,WO3,4.771,classifier: metal; uncommon oxidation state
+Ga(MoO2)2,ternary,AB2O4,2.147,0.232,0.34,-0.086,CuO,7.976,classifier: metal; uncommon oxidation state
+FeO,binary,M2O2,2.098,0.184,0.932,-0.086,NiO,7.769,
+Zn2CoO4,ternary,AB2O4,2.184,0.271,0.008,-0.087,NiO,5.565,classifier: metal; uncommon oxidation state
+Co(CuO2)2,ternary,AB2O4,2.369,0.457,0.005,-0.088,NiO,7.062,classifier: metal; uncommon oxidation state
+Ti2MoO4,ternary,AB2O4,2.333,0.423,0.012,-0.09,TiO2,5.823,classifier: metal; uncommon oxidation state
+CrFeO3,ternary,ABO3,2.07,0.161,0.239,-0.091,NiO,8.432,classifier: metal
+Mn2BiO4,ternary,AB2O4,2.098,0.19,0.134,-0.092,WO3,7.083,classifier: metal; uncommon oxidation state
+Cr2BiO4,ternary,AB2O4,2.121,0.228,0.282,-0.107,WO3,7.854,classifier: metal; uncommon oxidation state
+Mn2ZnO4,ternary,AB2O4,2.204,0.312,0.003,-0.108,TiO2,5.495,classifier: metal
+Fe2BiO4,ternary,AB2O4,2.034,0.144,0.045,-0.11,WO3,10.625,classifier: metal
+Cu2NiO4,ternary,AB2O4,2.404,0.515,0.003,-0.11,CuO,5.109,classifier: metal; high uncertainty; uncommon oxidation state
+BaMoO3,ternary,ABO3,2.187,0.297,0.011,-0.111,TiO2,9.902,classifier: metal
+V(NiO2)2,ternary,AB2O4,2.029,0.14,0.084,-0.112,TiO2,4.973,classifier: metal; uncommon oxidation state
+Sn(WO2)2,ternary,AB2O4,2.232,0.345,0.063,-0.112,WO3,4.203,classifier: metal; uncommon oxidation state
+In(MoO2)2,ternary,AB2O4,2.167,0.28,0.231,-0.114,CuO,8.262,classifier: metal; uncommon oxidation state
+PbO,binary,M2O2,2.141,0.256,0.974,-0.115,SnO2,10.044,toxic (Cd/Pb)
+BaWO3,ternary,ABO3,2.201,0.316,0.001,-0.115,WO3,8.055,classifier: metal
+Cr(FeO2)2,ternary,AB2O4,2.088,0.204,0.03,-0.115,NiO,8.669,classifier: metal
+Ba(MoO2)2,ternary,AB2O4,2.171,0.291,0.002,-0.119,TiO2,9.859,classifier: metal; uncommon oxidation state
+TiCuO3,ternary,ABO3,2.165,0.288,0.014,-0.122,TiO2,6.386,classifier: metal
+Ba(NiO2)2,ternary,AB2O4,2.232,0.354,0.002,-0.123,TiO2,9.402,classifier: metal; uncommon oxidation state
+Bi(MoO2)2,ternary,AB2O4,2.238,0.361,0.128,-0.123,WO3,6.896,classifier: metal; uncommon oxidation state
+Mg2SnO4,ternary,AB2O4,3.96,0.168,0.183,-0.128,ZnO,7.192,classifier: metal
+V2CuO4,ternary,AB2O4,2.072,0.203,0.048,-0.131,TiO2,6.155,classifier: metal; uncommon oxidation state
+Zn(FeO2)2,ternary,AB2O4,2.176,0.311,0.001,-0.135,NiO,7.259,classifier: metal
+Ce2WO4,ternary,AB2O4,2.022,0.157,0.003,-0.136,WO3,12.748,classifier: metal; uncommon oxidation state
+Bi(WO2)2,ternary,AB2O4,2.275,0.412,0.07,-0.137,WO3,5.109,classifier: metal; uncommon oxidation state
+Cu2MoO4,ternary,AB2O4,2.193,0.333,0.09,-0.14,CuO,6.528,classifier: metal
+Zn(NiO2)2,ternary,AB2O4,2.194,0.334,0.002,-0.14,NiO,4.348,classifier: metal; uncommon oxidation state
+Mn2CuO4,ternary,AB2O4,2.181,0.328,0.036,-0.147,CuO,6.478,classifier: metal
+Ti(MoO2)2,ternary,AB2O4,2.143,0.292,0.013,-0.149,TiO2,6.779,classifier: metal; uncommon oxidation state
+Ga(WO2)2,ternary,AB2O4,2.25,0.401,0.078,-0.152,WO3,4.522,classifier: metal; uncommon oxidation state
+Fe2SnO4,ternary,AB2O4,2.081,0.233,0.016,-0.152,NiO,8.079,classifier: metal
+Mg2TiO4,ternary,AB2O4,3.607,0.548,0.031,-0.155,TiO2,3.437,classifier: metal; high uncertainty
+LaMn2O4,ternary,AB2O4,2.241,0.396,0.01,-0.155,TiO2,6.358,classifier: metal; uncommon oxidation state
+MnCr2O4,ternary,AB2O4,2.047,0.203,0.315,-0.156,TiO2,6.15,classifier: metal
+WO3,binary,M2O6,2.057,0.214,0.042,-0.158,WO3,0.0,classifier: metal
+Ti2CuO4,ternary,AB2O4,2.228,0.39,0.005,-0.162,TiO2,5.909,classifier: metal; uncommon oxidation state
+FeCoO3,ternary,ABO3,2.16,0.322,0.133,-0.162,NiO,7.235,classifier: metal
+Cr2SnO4,ternary,AB2O4,2.116,0.278,0.159,-0.162,CuO,7.406,classifier: metal
+Cr2CoO4,ternary,AB2O4,2.007,0.174,0.066,-0.167,NiO,7.7,classifier: metal
+GaCoO3,ternary,ABO3,2.151,0.32,0.083,-0.168,NiO,6.506,classifier: metal
+LaCr2O4,ternary,AB2O4,2.07,0.24,0.018,-0.17,TiO2,8.164,classifier: metal; uncommon oxidation state
+BaCoO3,ternary,ABO3,2.127,0.304,0.004,-0.176,TiO2,10.53,classifier: metal; uncommon oxidation state
+BaCe2O4,ternary,AB2O4,2.207,0.385,0.026,-0.178,TiO2,13.768,classifier: metal
+CrNiO3,ternary,ABO3,2.015,0.195,0.21,-0.18,NiO,6.707,classifier: metal; uncommon oxidation state
+Ti(CuO2)2,ternary,AB2O4,2.128,0.308,0.062,-0.18,CuO,7.094,classifier: metal
+ZnWO3,ternary,ABO3,2.075,0.258,0.004,-0.183,WO3,4.351,classifier: metal
+Zr2O3,binary,M2O3,3.973,0.219,0.336,-0.192,TiO2,3.729,classifier: metal; uncommon oxidation state
+LaVO3,ternary,ABO3,2.008,0.213,0.37,-0.205,TiO2,6.532,classifier: metal; uncommon oxidation state
+ZnMoO3,ternary,ABO3,2.042,0.255,0.036,-0.213,CuO,7.201,classifier: metal
+VZn2O4,ternary,AB2O4,2.005,0.222,0.215,-0.217,TiO2,5.682,classifier: metal; uncommon oxidation state
+TiMoO3,ternary,ABO3,2.138,0.359,0.008,-0.221,TiO2,6.129,classifier: metal; uncommon oxidation state
+Ce2MnO4,ternary,AB2O4,2.308,0.535,0.126,-0.227,TiO2,12.054,classifier: metal; high uncertainty
+Cu2O3,binary,M2O3,2.249,0.481,0.019,-0.232,CuO,4.391,classifier: metal; uncommon oxidation state
+Ti(NiO2)2,ternary,AB2O4,2.071,0.321,0.006,-0.25,TiO2,4.678,classifier: metal
+Ba2CoO4,ternary,AB2O4,2.038,0.29,0.004,-0.252,TiO2,10.987,classifier: metal; uncommon oxidation state
+CeCuO3,ternary,ABO3,2.063,0.319,0.003,-0.256,TiO2,12.378,classifier: metal
+Fe(CuO2)2,ternary,AB2O4,2.134,0.392,0.01,-0.258,NiO,7.982,classifier: metal; uncommon oxidation state
+Ga(NiO2)2,ternary,AB2O4,2.085,0.344,0.098,-0.259,NiO,5.203,classifier: metal; uncommon oxidation state
+Ti2NiO4,ternary,AB2O4,2.124,0.39,0.007,-0.266,TiO2,3.772,classifier: metal; uncommon oxidation state
+Ga(CuO2)2,ternary,AB2O4,2.17,0.436,0.418,-0.266,CuO,5.691,classifier: metal; uncommon oxidation state
+TiMn2O4,ternary,AB2O4,2.186,0.472,0.004,-0.285,TiO2,2.22,classifier: metal
+TiO,binary,M2O2,2.229,0.521,0.051,-0.293,TiO2,5.121,classifier: metal; high uncertainty; uncommon oxidation state
+Ti2GaO4,ternary,AB2O4,2.045,0.341,0.397,-0.295,TiO2,4.851,classifier: metal; uncommon oxidation state
+BaNiO3,ternary,ABO3,2.047,0.35,0.004,-0.303,TiO2,9.617,classifier: metal; uncommon oxidation state
+Ti2ZnO4,ternary,AB2O4,2.089,0.396,0.005,-0.307,TiO2,4.226,classifier: metal; uncommon oxidation state
+GaCuO3,ternary,ABO3,2.207,0.523,0.517,-0.315,CuO,6.283,high uncertainty; uncommon oxidation state
+CeMn2O4,ternary,AB2O4,2.066,0.385,0.009,-0.32,TiO2,10.044,classifier: metal
+Ti2MnO4,ternary,AB2O4,2.278,0.603,0.004,-0.325,TiO2,1.982,classifier: metal; high uncertainty; uncommon oxidation state
+CuNiO3,ternary,ABO3,2.154,0.519,0.003,-0.364,CuO,5.537,classifier: metal; high uncertainty; uncommon oxidation state

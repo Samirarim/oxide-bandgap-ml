@@ -1,0 +1,21 @@
+rank,formula,type,template,pred_gap,uncertainty,P_nonmetal,margin,nearest_reference,distance_to_ref,flags
+1,In2SnO4,ternary,AB2O4,3.04,0.1,0.995,0.86,In2O3,0.846,
+2,Sr(BiO2)2,ternary,AB2O4,2.905,0.068,0.943,0.837,WO3,10.756,
+3,Cu(SnO2)2,ternary,AB2O4,2.904,0.1,0.844,0.804,In2O3,7.131,
+4,Ba(SnO2)2,ternary,AB2O4,3.033,0.17,0.658,0.797,In2O3,9.495,
+5,Sn(BiO2)2,ternary,AB2O4,2.932,0.143,0.475,0.789,SnO2,7.61,classifier: metal
+6,Mg(BiO2)2,ternary,AB2O4,3.107,0.126,0.417,0.767,WO3,9.893,classifier: metal
+7,Zn(BiO2)2,ternary,AB2O4,2.848,0.082,0.572,0.766,In2O3,9.035,
+8,MgWO3,ternary,ABO3,3.058,0.181,0.002,0.761,WO3,4.83,classifier: metal
+9,Ni(SnO2)2,ternary,AB2O4,3.105,0.142,0.547,0.753,In2O3,6.362,
+10,ZnO,binary,M2O2,2.894,0.153,0.961,0.741,ZnO,0.0,
+11,In2NiO4,ternary,AB2O4,2.85,0.115,0.288,0.734,In2O3,6.272,classifier: metal
+12,Ba(BiO2)2,ternary,AB2O4,2.79,0.056,0.927,0.734,WO3,11.326,
+13,GaBiO3,ternary,ABO3,2.927,0.202,0.994,0.725,In2O3,7.658,
+14,Ce2MgO4,ternary,AB2O4,3.037,0.253,0.086,0.71,TiO2,12.383,classifier: metal
+15,MgMoO3,ternary,ABO3,3.098,0.194,0.106,0.708,TiO2,6.787,classifier: metal
+16,BaCr2O4,ternary,AB2O4,2.932,0.229,0.019,0.703,TiO2,9.325,classifier: metal
+17,CoSnO3,ternary,ABO3,3.013,0.299,0.051,0.688,NiO,6.94,classifier: metal
+18,PbO2,binary,M2O4,2.857,0.199,0.927,0.658,SnO2,8.599,toxic (Cd/Pb)
+19,MnSnO3,ternary,ABO3,2.829,0.184,0.205,0.646,In2O3,6.747,classifier: metal
+20,TiSnO3,ternary,ABO3,2.827,0.183,0.281,0.644,TiO2,6.206,classifier: metal

@@ -20,6 +20,19 @@ def group_kfold(n_splits: int = 5) -> GroupKFold:
     return GroupKFold(n_splits=n_splits, shuffle=True, random_state=SEED)
 
 
+class FixedSplits:
+    """Wraps a pre-computed list of (train_idx, test_idx) so every model sees exactly the same folds."""
+
+    def __init__(self, splits):
+        self.splits = [(np.asarray(tr), np.asarray(te)) for tr, te in splits]
+
+    def split(self, X=None, y=None, groups=None):
+        return iter(self.splits)
+
+    def get_n_splits(self, X=None, y=None, groups=None):
+        return len(self.splits)
+
+
 def run_cv(model, X, y, splitter, groups=None):
     """Fit a fresh copy of `model` on each training fold and score it on the held-out fold.
 
